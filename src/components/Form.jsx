@@ -3,7 +3,6 @@ import { Taskdata } from "./task";
 import "./Form.css";
 
 
-
 export function TaskManager() {
   const [task, setTask] = useState({ title: "", priority: "", status: "incomplete" });
   const [forceRender, setForceRender] = useState(true);

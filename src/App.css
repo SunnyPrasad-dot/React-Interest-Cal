@@ -1,107 +1,138 @@
-/* Container */
-.shopping-container {
-  max-width: 600px;
-  margin: 40px auto;
-  padding: 25px;
-  border-radius: 15px;
-  background: #f9f9f9;
-  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
-  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f6fa;
+}
+
+.container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+/* Login Form */
+.login-form {
+  background: #fff;
+  padding: 40px 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  width: 350px;
   text-align: center;
 }
 
-/* Title */
-.title {
-  font-size: 2rem;
+.login-form h2 {
+  margin-bottom: 20px;
   color: #333;
-  margin-bottom: 25px;
 }
 
-/* Input Section */
-.input-section {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
-  justify-content: center;
-  margin-bottom: 25px;
-}
-
-.input-section input {
-  padding: 10px 14px;
-  border: 1px solid #ccc;
+.login-form input {
+  width: 100%;
+  padding: 12px 15px;
+  margin-bottom: 15px;
+  border: 1px solid #ddd;
   border-radius: 8px;
-  font-size: 1rem;
-  outline: none;
-  transition: border 0.3s;
+  font-size: 14px;
 }
 
-.input-section input:focus {
+.login-form input:focus {
   border-color: #007bff;
+  outline: none;
 }
 
-/* Buttons */
-.btn {
-  padding: 10px 18px;
+.login-form button {
+  width: 100%;
+  padding: 12px;
   border: none;
   border-radius: 8px;
+  background: #007bff;
+  color: #fff;
+  font-size: 16px;
   cursor: pointer;
-  font-size: 0.95rem;
-  transition: all 0.3s ease;
-  font-weight: 500;
+  transition: 0.3s;
 }
 
-.add-btn {
-  background-color: #28a745;
-  color: #fff;
+.login-form button:hover {
+  background: #0056b3;
 }
 
-.add-btn:hover {
-  background-color: #218838;
+.error {
+  color: #ff4d4d;
+  margin-bottom: 15px;
+  font-size: 14px;
 }
 
-.remove-all-btn {
-  background-color: #dc3545;
-  color: #fff;
-}
-
-.remove-all-btn:hover {
-  background-color: #b02a37;
-}
-
-.delete-btn {
-  background-color: #ff9800;
-  color: #fff;
-}
-
-.delete-btn:hover {
-  background-color: #e68900;
-}
-
-/* Product Card */
-.product-card {
+/* Product Page */
+.product-page {
+  width: 400px;
   background: #fff;
+  padding: 30px;
   border-radius: 12px;
-  padding: 18px;
-  margin: 12px 0;
-  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.1);
-  text-align: left;
-  position: relative;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  text-align: center;
 }
 
-.product-card h3 {
+.product-input {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.product-input input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+.product-input button {
+  padding: 10px 15px;
+  border-radius: 8px;
+  border: none;
+  background: #007bff;
+  color: #fff;
+  cursor: pointer;
+}
+
+.product-input button:hover {
+  background: #0056b3;
+}
+
+.product-list {
+  list-style: none;
+  padding: 0;
   margin: 0;
-  font-size: 1.2rem;
-  color: #222;
 }
 
-.product-card h4 {
-  margin: 6px 0 12px;
-  color: #555;
-  font-weight: normal;
+.product-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f1f1f1;
+  margin-bottom: 10px;
+  padding: 10px 15px;
+  border-radius: 8px;
 }
 
-.product-card .delete-btn {
-  position: absolute;
-  top: 15px;
-  right: 15px;
+.product-list button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  margin-left: 5px;
+  font-size: 16px;
+}
+
+.logout-btn {
+  margin-top: 20px;
+  padding: 10px 15px;
+  border-radius: 8px;
+  border: none;
+  background: #ff4d4d;
+  color: #fff;
+  cursor: pointer;
+}
+
+.logout-btn:hover {
+  background: #cc0000;
 }
